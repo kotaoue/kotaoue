@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->11月29日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->11月30日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->8,542歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/522213"><img src="https://m.media-amazon.com/images/I/51oo5k8w6uL._SL500_.jpg" alt="未来の二つの顔 (創元SF文庫) (創元推理文庫 663-5)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/1oWlUSljPUqKwbvEl0C3zE"><img src="https://i.scdn.co/image/ab67616d0000b273c8f7c8f061c36721d6fb10e8" alt="Tokyo Incidents - 群青日和" width="128px"><br>Tokyo Incidents<br>群青日和</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->3,604歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/630732"><img src="https://m.media-amazon.com/images/I/51WG9sTh7+L._SL500_.jpg" alt="もしドラえもんの「ひみつ道具」が実現したら タケコプターで読み解く経済入門" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/6KYma5OyCHPhSFTFz0PXnk"><img src="https://i.scdn.co/image/ab67616d0000b273ffabf144d9210b0bbff51e69" alt="Kazuyoshi Saito - 一人よがり" width="128px"><br>Kazuyoshi Saito<br>一人よがり</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
