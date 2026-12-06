@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->12月5日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->12月6日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->3,765歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/4722844"><img src="https://m.media-amazon.com/images/I/419IobwkSrL._SL500_.jpg" alt="コミュニケーションは、要らない (幻冬舎新書)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/6DD4KuAv2ykyZCUXIjBQgu"><img src="https://i.scdn.co/image/ab67616d0000b273f6ea0fd3ee08337f83b3c92a" alt="Ryohu - Anytime, Anywhere, Anyone" width="128px"><br>Ryohu<br>Anytime, Anywhere, Anyone</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->6,510歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/8105204"><img src="https://m.media-amazon.com/images/I/51R78k-uW3L._SL500_.jpg" alt="Search Inside Yourself" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/2s5HLt5c6RUgE2R2NxINpq"><img src="https://i.scdn.co/image/ab67616d0000b273912a708758bba396bb49ad4f" alt="Hikaru Utada, Nariaki - 丸ノ内サディスティック" width="128px"><br>Hikaru Utada, Nariaki<br>丸ノ内サディスティック</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
