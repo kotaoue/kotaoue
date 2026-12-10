@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->12月8日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->12月9日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->812歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/22209663"><img src="https://m.media-amazon.com/images/I/51RAe3tP-xL._SL500_.jpg" alt="Y字路はなぜ生まれるのか？ 【本邦初！街の見方がまったく変わる「Y字路学」の第一歩】" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/4t3UOO66eZDr4Jnjht1kNt"><img src="https://i.scdn.co/image/ab67616d0000b2732e3ba4cf7f5095cfd24f1d67" alt="RIP SLYME - Tokyo Classic" width="128px"><br>RIP SLYME<br>Tokyo Classic</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->1,646歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/21938094"><img src="https://m.media-amazon.com/images/I/41RXPguOg0L._SL500_.jpg" alt="なぜ依存を注入するのか　DIの原理・原則とパターン (Compass Booksシリーズ)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/45rep3pdikLTQJaSwpvLoN"><img src="https://i.scdn.co/image/ab67616d0000b2735d838e307e9563c27d895219" alt="TANAKA ALICE - TOKIO" width="128px"><br>TANAKA ALICE<br>TOKIO</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
