@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->12月12日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->12月13日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->10,388歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/22001759"><img src="https://m.media-amazon.com/images/I/41622qhJrsL._SL500_.jpg" alt="「性格が悪い」とはどういうことか　――ダークサイドの心理学 (ちくま新書 １８０６)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/5SE6uurKl3SNqR7v0SaHCl"><img src="https://i.scdn.co/image/ab67616d0000b2735d2a3d16686e8a8549017198" alt="Shikao Suga - 東京ゼロメートル地帯" width="128px"><br>Shikao Suga<br>東京ゼロメートル地帯</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->4,143歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/4722844"><img src="https://m.media-amazon.com/images/I/419IobwkSrL._SL500_.jpg" alt="コミュニケーションは、要らない (幻冬舎新書)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/3IyVMycn8ADFeY2a3p0YJS"><img src="https://i.scdn.co/image/ab67616d0000b273dbdc917ed9466f2722988f59" alt="Shogo Hamada - グッドナイト・トーキョー" width="128px"><br>Shogo Hamada<br>グッドナイト・トーキョー</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
