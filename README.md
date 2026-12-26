@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->12月25日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->12月26日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->699歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/18345537"><img src="https://m.media-amazon.com/images/I/41umdmCIC+L._SL500_.jpg" alt="知ってるつもり: 無知の科学 (ハヤカワ文庫 NF 578)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/4wzR8DuyNnzeapHt0h4rwI"><img src="https://i.scdn.co/image/ab67616d0000b273c0616a84c12443f1b2bba314" alt="KOHH, J $tash - 違う一日 (feat. J $tash)" width="128px"><br>KOHH, J $tash<br>違う一日 (feat. J $tash)</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->12,852歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/17326506"><img src="https://m.media-amazon.com/images/I/41k3ovB0kCL._SL500_.jpg" alt="恐れのない組織――「心理的安全性」が学習・イノベーション・成長をもたらす" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/5PcI0yi7MiVg9qT60Ii1lN"><img src="https://i.scdn.co/image/ab67616d0000b27321acf7fbe6cfd68860648ae3" alt="GING NANG BOYZ - 東京" width="128px"><br>GING NANG BOYZ<br>東京</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
