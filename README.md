@@ -38,9 +38,9 @@
 
 <!-- BLOG_ENTRIES_END -->
 
-| <!-- PEDOMETER_DATE_START -->12月26日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
+| <!-- PEDOMETER_DATE_START -->12月27日の歩数<!-- PEDOMETER_DATE_END --> | バリカン | [読みたい本](https://bookmeter.com/users/104/books/wish) | [今日の東京ソング](https://open.spotify.com/user/80642b45zkloa0ukardrhhqb6) |
 | - | - | - | - |
-| <!-- PEDOMETER_STEPS_START -->12,852歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/17326506"><img src="https://m.media-amazon.com/images/I/41k3ovB0kCL._SL500_.jpg" alt="恐れのない組織――「心理的安全性」が学習・イノベーション・成長をもたらす" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/5PcI0yi7MiVg9qT60Ii1lN"><img src="https://i.scdn.co/image/ab67616d0000b27321acf7fbe6cfd68860648ae3" alt="GING NANG BOYZ - 東京" width="128px"><br>GING NANG BOYZ<br>東京</a><!-- SPOTIFY_TRACK_END --> |
+| <!-- PEDOMETER_STEPS_START -->10,418歩<!-- PEDOMETER_STEPS_END --> | [![Bouze](https://raw.githubusercontent.com/kotaoue/Bouze/refs/heads/main/results/badge.svg)](https://github.com/kotaoue/Bouze) | <!-- WISH_BOOK_START --><a href="https://bookmeter.com/books/1802"><img src="https://m.media-amazon.com/images/I/51CJvM0bQRL._SL500_.jpg" alt="パイドン: 魂の不死について (岩波文庫 青 602-2)" width="128px"></a><!-- WISH_BOOK_END --> | <!-- SPOTIFY_TRACK_START --><a href="https://open.spotify.com/track/6ZoMuU8gq7Rotnj9NtUOVu"><img src="https://i.scdn.co/image/ab67616d0000b27390320a0f303b67ec0db3870d" alt="DA PUMP - South Guys in Tokio" width="128px"><br>DA PUMP<br>South Guys in Tokio</a><!-- SPOTIFY_TRACK_END --> |
 
 [![Exercise Streak](https://raw.githubusercontent.com/kotaoue/FitnessStreak/refs/heads/main/results/heatmap.svg)](https://github.com/kotaoue/FitnessStreak)
 
